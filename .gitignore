@@ -9,3 +9,7 @@ __pycache__/
 .venv/
 .pytest_cache/
 .next/
+
+/comparison/price_engine
+/comparison/history.local*.json
+/comparison/.quotes/
