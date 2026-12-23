@@ -1,0 +1,26 @@
+{
+  "location": "demo-address",
+  "items": {"milk-toned-1L": 1, "rice-basmati-1kg": 1, "eggs-6": 1},
+  "stores": [
+    {
+      "name": "Store A",
+      "location": "demo-address",
+      "delivery_fee": 2500,
+      "offers": {
+        "milk-toned-1L": {"price": 6200, "stock": 8},
+        "rice-basmati-1kg": {"price": 12000, "stock": 3},
+        "eggs-6": {"price": 8000, "stock": 2}
+      }
+    },
+    {
+      "name": "Store B",
+      "location": "demo-address",
+      "delivery_fee": 2000,
+      "offers": {
+        "milk-toned-1L": {"price": 6500, "stock": 5},
+        "rice-basmati-1kg": {"price": 11000, "discount": 500, "stock": 2},
+        "eggs-6": {"price": 8500, "stock": 3}
+      }
+    }
+  ]
+}
